@@ -8,7 +8,7 @@
 <div align="center">
   <a href="https://minhle.xyz">
     <img alt="What I do"
-         src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=14B8A6&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%E2%80%94+I+build+the+whole+product;Government+%26+enterprise+platforms+used+by+millions;Kafka+%C2%B7+Redis+%C2%B7+Postgres+%C2%B7+system+design;Open-source+%E2%80%94+31+PRs+merged+at+Node.js%2C+NestJS%2C+Vite%2C+Astro;151+engineering+deep-dives+and+counting;Open+to+freelance+%26+contract+work" />
+         src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=14B8A6&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%E2%80%94+I+build+the+whole+product;Government+%26+enterprise+platforms+used+by+millions;Kafka+%C2%B7+Redis+%C2%B7+Postgres+%C2%B7+system+design;Open-source+%E2%80%94+36+PRs+merged+at+Node.js%2C+NestJS%2C+Vite%2C+Astro;151+engineering+deep-dives+and+counting;Open+to+freelance+%26+contract+work" />
   </a>
 </div>
 
@@ -19,8 +19,9 @@
     <img alt="Followers" src="https://img.shields.io/github/followers/DucMinhNe?label=Followers&style=flat-square&color=14b8a6&labelColor=0d1117" />
   </a>
   <a href="#-open-source-contributions">
-    <img alt="Open source" src="https://img.shields.io/badge/Open%20Source-31%20PRs%20merged-14b8a6?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" />
+    <img alt="Open source" src="https://img.shields.io/badge/Open%20Source-36%20PRs%20merged-14b8a6?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" />
   </a>
+  <img alt="Token2049 1st place" src="https://img.shields.io/badge/%F0%9F%8F%86%20Token2049-1st%20place%20%C2%B7%20%245K-22c55e?style=flat-square&labelColor=0d1117" />
   <img alt="Pull Shark" src="https://img.shields.io/badge/%F0%9F%A6%88%20Pull%20Shark-x3-14b8a6?style=flat-square&labelColor=0d1117" />
   <img alt="Location" src="https://img.shields.io/badge/Ho%20Chi%20Minh%20City-GMT%2B7-14b8a6?style=flat-square&labelColor=0d1117" />
   <img alt="Open to work" src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Contract-22c55e?style=flat-square&labelColor=0d1117" />
@@ -40,7 +41,7 @@
 ## 🧑‍💻 About me
 
 - 🔭 **Currently** — building [`minhle.xyz`](https://minhle.xyz) and writing its engineering journal: **151 deep-dives across 22 topics** on Kafka, Redis, Postgres, Elasticsearch & distributed systems.
-- 🌳 **Open source** — **31 pull requests merged** into projects like **Node.js (undici), NestJS, Vite, Astro, Svelte, react-hook-form, TanStack Query & Pinia** — several the same day, a few by the **founder / core team**.
+- 🌳 **Open source** — **36 pull requests merged** across **34 projects** — Node.js (undici), NestJS, React Router, Vite, Astro, Svelte, TanStack Query, react-hook-form, fast-json-stringify, qs, Redux Toolkit, Pinia and more — several the same day, a few by the **founder / core team**.
 - 🌏 **Shipped** — government & enterprise platforms used by **millions** of people, end to end.
 - 🏆 **1st place ($5K)** — won *Best of Polkadot* at **Token2049 Origins 2025** with crypto payments sent through X (Twitter) DMs.
 - 🤖 **Built** — [Dessistant](https://dessistant.xyz/): real-time blockchain indexing + LLM trade execution + automated market-making on Uniswap & KyberSwap.
@@ -98,7 +99,7 @@ const marcus = {
 
 ## 🌳 Open-source contributions
 
-**31 pull requests merged** into widely-used open-source projects — from a one-line crash-regression fix in Node.js core to docs, examples & correctness fixes, several merged **the same day**, a few by the project's **founder / core team**.
+**36 pull requests merged** across 34 widely-used open-source projects — from a one-line HTTP/2 crash fix in Node.js core to correctness and type fixes in fast-json-stringify, qs, validators, Redux Toolkit and type-fest — several merged **the same day**, a few by the project's **founder / core team**.
 
 | Project | Contribution | |
 | --- | --- | --- |
@@ -114,8 +115,30 @@ const marcus = {
 | **[Svelte](https://github.com/sveltejs/svelte/pull/18367)** | fixed invalid CSS in a runnable docs example | ✅ same-day |
 | **[Nx](https://github.com/nrwl/nx/pull/35852)** | corrected user-facing error messages | ✅ merged by core maintainer |
 | **[Medusa](https://github.com/medusajs/medusa/pull/15564)** | fixed the Workflows tutorial docs | ✅ merged |
+| **[fast-json-stringify](https://github.com/fastify/fast-json-stringify/pull/846)** | resolved `$ref` definitions with percent-encoded keys (+ tests) | ✅ merged · Fastify org |
+| **[Redux Toolkit](https://github.com/reduxjs/redux-toolkit/pull/5315)** | resolved 3 maintainer TODOs in RTK Query hooks (React 19 ready) | ✅ merged · type-checked on React 18 & 19 |
+| **[qs](https://github.com/ljharb/qs/pull/561)** | fixed key encoding when `allowEmptyArrays` is set (+ tests) | ✅ merged |
+| **[validators](https://github.com/python-validators/validators/pull/464)** · Python | fixed broken ISIN checksum validation (accepted any check digit) | ✅ merged |
+| **[luxon](https://github.com/moment/luxon/pull/1782)** | accepted the obsolete `UT` zone in `fromRFC2822` | ✅ merged |
+| **[boltons](https://github.com/mahmoud/boltons/pull/404)** · Python | fixed `OrderedMultiDict` equality against plain mappings | ✅ merged |
+| **[type-fest](https://github.com/sindresorhus/type-fest/pull/1455)** | fixed `StringRepeat` for extremely large and small counts | ✅ merged · TS types |
+| **[go-chi](https://github.com/go-chi/chi/pull/1110)** · Go | honored `Discard()` in `httpFancyWriter.ReadFrom` | ✅ merged |
 
-<sub>Also merged into **[Vitest](https://github.com/vitest-dev/vitest/pull/10573)**, **[Koa](https://github.com/koajs/koa/pull/1978)**, **[Jotai](https://github.com/pmndrs/jotai/pull/3331)**, **[Socket.IO](https://github.com/socketio/socket.io/pull/5508)**, **[go-chi](https://github.com/go-chi/chi/pull/1110)** (Go), **[OpenTelemetry C++](https://github.com/open-telemetry/opentelemetry-cpp/pull/4111)** (CNCF), **[OpenEMR](https://github.com/openemr/openemr/pull/12327)**, and **[Svelte language-tools](https://github.com/sveltejs/language-tools/pull/3039)** — the official VS Code extension.</sub>
+<sub>Also merged into **[Vitest](https://github.com/vitest-dev/vitest/pull/10573)**, **[Koa](https://github.com/koajs/koa/pull/1978)**, **[Jotai](https://github.com/pmndrs/jotai/pull/3331)**, **[Socket.IO](https://github.com/socketio/socket.io/pull/5508)**, **[Fastify](https://github.com/fastify/fastify/pull/6747)**, **[Rollup](https://github.com/rollup/rollup/pull/6421)**, **[Zod](https://github.com/colinhacks/zod/pull/6063)**, **[TypeORM](https://github.com/typeorm/typeorm/pull/12554)**, **[Strapi](https://github.com/strapi/strapi/pull/26508)**, **[Echo](https://github.com/labstack/echo/pull/3026)**, **[OpenTelemetry C++](https://github.com/open-telemetry/opentelemetry-cpp/pull/4111)** (CNCF), **[OpenEMR](https://github.com/openemr/openemr/pull/12327)**, and **[Svelte language-tools](https://github.com/sveltejs/language-tools/pull/3039)** — the official VS Code extension.</sub>
+
+---
+
+## ✍️ Featured deep-dives
+
+Recent entries from the **[engineering journal](https://minhle.xyz/blog)** — 151 posts across 22 topics on Kafka, Redis, Postgres, JVM, Kubernetes and networking:
+
+- **[Nagle's Algorithm and TCP Delayed ACK](https://minhle.xyz/blog/nagle-algorithm-tcp-delayed-ack-40ms-latency-spikes)** — why small writes get stuck at 40 ms latency multiples, and how `TCP_NODELAY` / `writev` fix it
+- **[JVM Direct ByteBuffer leaks](https://minhle.xyz/blog/jvm-direct-bytebuffer-leaks-netty-off-heap-oom)** — why Netty and gRPC crash with `OutOfMemoryError` while heap is still free
+- **[PostgreSQL subtransactions and SLRU overflow](https://minhle.xyz/blog/postgres-subtransactions-slru-overflow-savepoint-collapse)** — why `SAVEPOINT`s inside loops collapse replica performance
+- **[Kafka zero-copy and page-cache thrashing](https://minhle.xyz/blog/kafka-zero-copy-page-cache-thrashing-slow-consumers)** — why a slow consumer starves producer throughput
+- **[Redis BGSAVE, transparent huge pages and COW](https://minhle.xyz/blog/redis-bgsave-transparent-huge-pages-cow-oom-kills)** — why a 4 KB write triggers 2 MB copy-on-write OOM kills
+
+→ Browse all topics at **[minhle.xyz/blog](https://minhle.xyz/blog)**
 
 ---
 
@@ -130,10 +153,15 @@ const marcus = {
 </div>
 
 <div align="center">
-  <img height="165" alt="GitHub stats"
-       src="https://github-readme-stats.vercel.app/api?username=DucMinhNe&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=14b8a6&icon_color=14b8a6&text_color=9aa5b1" />
-  <img height="165" alt="Top languages"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=DucMinhNe&layout=compact&hide_border=true&langs_count=8&bg_color=0d1117&title_color=14b8a6&text_color=9aa5b1" />
+  <img width="100%" alt="GitHub profile summary"
+       src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DucMinhNe&theme=github_dark" />
+</div>
+
+<div align="center">
+  <img alt="Top languages by commit"
+       src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DucMinhNe&theme=github_dark" />
+  <img alt="Productive time"
+       src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DucMinhNe&theme=github_dark&utcOffset=7" />
 </div>
 
 <div align="center">
@@ -142,12 +170,7 @@ const marcus = {
 </div>
 
 <div align="center">
-  <img width="100%" alt="Contribution activity graph"
-       src="https://github-readme-activity-graph.vercel.app/graph?username=DucMinhNe&bg_color=0d1117&color=14b8a6&line=14b8a6&point=ffffff&area=true&area_color=14b8a6&hide_border=true&custom_title=Contribution%20activity" />
-</div>
-
-<div align="center">
-  <img width="100%" alt="GitHub metrics" src="./github-metrics.svg" />
+  <img width="100%" alt="GitHub metrics — 3D contribution calendar" src="./github-metrics.svg" />
 </div>
 
 ---
@@ -168,8 +191,15 @@ const marcus = {
 | **[Dessistant](https://dessistant.xyz/)** | AI Web3 trading — real-time chain indexing, LLM trade execution, automated market-making (Next.js · NestJS · Kafka · MongoDB · Redis) |
 | **Whampay** | 🏆 **1st place · $5K** at Token2049 Origins 2025 — crypto remittance sent through X (Twitter) DMs |
 | **[AnGiDay](https://angiday.xyz/)** · **[MemeTV](https://memetv.cc/)** | Consumer products — swipeable food discovery & live 1-on-1 social video |
+| **[Engineering Journal](https://minhle.xyz/blog)** | 151 deep-dives on Kafka, Postgres, Redis, JVM, Kubernetes & distributed systems |
 
 → More at **[minhle.xyz/#projects](https://minhle.xyz/#projects)** · read the journal at **[minhle.xyz/blog](https://minhle.xyz/blog)**
+
+---
+
+## 🤝 Let's build something
+
+I'm open to **freelance & contract** work — product engineering, platform / API design, or distributed-systems consulting. The fastest way to reach me is **[ducminhldm@gmail.com](mailto:ducminhldm@gmail.com)** or **[LinkedIn](https://www.linkedin.com/in/minhleit)**.
 
 ---
 
