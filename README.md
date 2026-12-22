@@ -8,7 +8,7 @@
 <div align="center">
   <a href="https://minhle.xyz">
     <img alt="What I do"
-         src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=14B8A6&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%E2%80%94+I+build+the+whole+product;Government+%26+enterprise+platforms+used+by+millions;Kafka+%C2%B7+Redis+%C2%B7+Postgres+%C2%B7+system+design;Open-source+%E2%80%94+36+PRs+merged+at+Node.js%2C+NestJS%2C+Vite%2C+Astro;157+engineering+deep-dives+and+counting;Open+to+freelance+%26+contract+work" />
+         src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=14B8A6&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%E2%80%94+I+build+the+whole+product;Government+%26+enterprise+platforms+used+by+millions;Kafka+%C2%B7+Redis+%C2%B7+Postgres+%C2%B7+system+design;Open-source+%E2%80%94+36+PRs+merged+at+Node.js%2C+NestJS%2C+Vite%2C+Astro;159+engineering+deep-dives+and+counting;Open+to+freelance+%26+contract+work" />
   </a>
 </div>
 
@@ -40,7 +40,7 @@
 
 ## 🧑‍💻 About me
 
-- 🔭 **Currently** — building [`minhle.xyz`](https://minhle.xyz) and writing its engineering journal: **157 deep-dives across 22 topics** on Kafka, Redis, Postgres, Elasticsearch & distributed systems.
+- 🔭 **Currently** — building [`minhle.xyz`](https://minhle.xyz) and writing its engineering journal: **159 deep-dives across 22 topics** on Kafka, Redis, Postgres, Elasticsearch & distributed systems.
 - 🌳 **Open source** — **36 pull requests merged** across **34 projects** — Node.js (undici), NestJS, React Router, Vite, Astro, Svelte, TanStack Query, react-hook-form, fast-json-stringify, qs, Redux Toolkit, Pinia and more — several the same day, a few by the **founder / core team**.
 - 🌏 **Shipped** — government & enterprise platforms used by **millions** of people, end to end.
 - 🏆 **1st place ($5K)** — won *Best of Polkadot* at **Token2049 Origins 2025** with crypto payments sent through X (Twitter) DMs.
@@ -130,7 +130,7 @@ const marcus = {
 
 ## ✍️ Featured deep-dives
 
-Recent entries from the **[engineering journal](https://minhle.xyz/blog)** — 157 posts across 22 topics on Kafka, Redis, Postgres, JVM, Kubernetes and networking:
+Recent entries from the **[engineering journal](https://minhle.xyz/blog)** — 159 posts across 22 topics on Kafka, Redis, Postgres, JVM, Kubernetes and networking:
 
 - **[Nagle's Algorithm and TCP Delayed ACK](https://minhle.xyz/blog/nagle-algorithm-tcp-delayed-ack-40ms-latency-spikes)** — why small writes get stuck at 40 ms latency multiples, and how `TCP_NODELAY` / `writev` fix it
 - **[JVM Direct ByteBuffer leaks](https://minhle.xyz/blog/jvm-direct-bytebuffer-leaks-netty-off-heap-oom)** — why Netty and gRPC crash with `OutOfMemoryError` while heap is still free
@@ -191,7 +191,7 @@ Recent entries from the **[engineering journal](https://minhle.xyz/blog)** — 1
 | **[Dessistant](https://dessistant.xyz/)** | AI Web3 trading — real-time chain indexing, LLM trade execution, automated market-making (Next.js · NestJS · Kafka · MongoDB · Redis) |
 | **Whampay** | 🏆 **1st place · $5K** at Token2049 Origins 2025 — crypto remittance sent through X (Twitter) DMs |
 | **[AnGiDay](https://angiday.xyz/)** · **[MemeTV](https://memetv.cc/)** | Consumer products — swipeable food discovery & live 1-on-1 social video |
-| **[Engineering Journal](https://minhle.xyz/blog)** | 157 deep-dives on Kafka, Postgres, Redis, JVM, Kubernetes & distributed systems |
+| **[Engineering Journal](https://minhle.xyz/blog)** | 159 deep-dives on Kafka, Postgres, Redis, JVM, Kubernetes & distributed systems |
 
 → More at **[minhle.xyz/#projects](https://minhle.xyz/#projects)** · read the journal at **[minhle.xyz/blog](https://minhle.xyz/blog)**
 
